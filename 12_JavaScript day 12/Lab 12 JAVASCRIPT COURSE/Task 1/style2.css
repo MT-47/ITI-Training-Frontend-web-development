@@ -1,0 +1,16 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-size: 1.2rem;
+  font-family: "Open Sans", sans-serif;
+}
+.navbar {
+  background-color: gray;
+  display: flex;
+  padding: 30px 30px;
+  flex-direction: column;
+}
+.container {
+  display: flex;
+  justify-content: right;
+}

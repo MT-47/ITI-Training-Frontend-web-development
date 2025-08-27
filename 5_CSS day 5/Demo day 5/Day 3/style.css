@@ -1,0 +1,109 @@
+a {
+  text-decoration: line-through;
+}
+
+.box {
+  width: 120px;
+  height: 120px;
+  background-color: aquamarine;
+  /* transform: scale(0); */
+  /* transition: transform 2s cubic-bezier(0, 0.72, 0.88, 0.09),
+  background-color 1s linear; */
+  position: relative;
+  /* animation-name: changeColor; */
+  animation-name: colorPosition;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-direction: alternate;
+}
+
+@keyframes colorPosition {
+  0% {
+    background-color: aquamarine;
+    top: 0;
+    left: 0;
+  }
+  25% {
+    background-color: blueviolet;
+    top: 0px;
+    left: 200px;
+  }
+  /*50% {
+    background-color: blue;
+    top: 200px;
+    left: 200px;
+  }
+  75% {
+    background-color: brown;
+    top: 200px;
+    left: 0px;
+  } */
+  100% {
+    background-color: aquamarine;
+    top: 0;
+    left: 0;
+  }
+}
+
+/* @keyframes animation-name{
+    from{property}
+    to{property}
+} */
+
+/* @keyframes changeColor {
+  from {
+    background-color: aquamarine;
+  }
+  to {
+    background-color: red;
+  }
+} */
+
+.box:hover {
+  transform: scaleX(2);
+  background-color: red;
+  /* transition will stop once you remove the hover */
+  /* transition: transform 2s cubic-bezier(0, 0.72, 0.88, 0.09),
+    background-color 1s linear; */
+}
+.padding {
+  padding: 20px;
+}
+
+.size {
+  box-sizing: border-box;
+}
+
+p {
+  text-shadow: 10px 10px 2px red;
+  color: red;
+  /* transition : proerty duration  timing-function*/
+  transition: all 2s linear;
+}
+p:hover {
+  color: black;
+  text-shadow: 10px 10px 2px rgb(86, 143, 44);
+}
+
+.hidden {
+  /* display: none; */
+  visibility: visible;
+}
+.shadow {
+  margin-left: 20px;
+  box-shadow: 10px 8px 2px 4px rgb(181, 181, 181);
+}
+
+.transform {
+  /* transform: translateX(50%); */
+  /* transform: rotateX(80deg); */
+  /* transform: scale(2); */
+  transform: skew(0deg);
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

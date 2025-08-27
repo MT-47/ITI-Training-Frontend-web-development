@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>HTML COURSE Lab 2</title>
+    </head>
+    <body>
+        <center>
+        <h1>registration page</h1>
+        <form action="./Thankyou.html" method="get">
+            <div>
+                <label for="fname">First name</label>
+                <input id="fname" type="text" placeholder="example : Mustafa" name="name"/>
+                <br />
+                <label for="lname">Last name</label>
+                <input id="lname" type="text" placeholder="Taher" name="name"/>
+                <br />
+            </div>
+            <div>
+                <label for="password1">password</label>
+                <input id="password1" type="password" name="password"/>
+                <br />    
+                <label for="password2">reapet password</label>
+                <input id="password2" type="password" name="password"/>
+                <br />
+            </div>
+            <div>
+                <label for="UserPic">User Picture</label>
+                <input id="UserPic" type="file" name="File">
+                <br />
+            </div>
+            <div>
+                <label>Gender</label>
+                <br />
+                <input id="male" type="radio" name="Gender" value="male">
+                <label for="male">Male</label>
+                <input id="female" type="radio" name="Gender" value="female">
+                <label for="female">Female</label>
+                <br />
+            </div>
+            <div>
+                <select name="Faculty">
+                <option value="1">Engineering</option>
+                <option value="2">Medicine</option>
+                <option value="3">Mass</option>
+                </select>
+                <br />
+            </div>
+            <div>
+                <fieldset>
+                    <label>interests</label>
+                    <br />
+                    <input type="checkbox" id="hobby1" name="interests" value="hobby1">
+                    <label for="hobby1">Programming</label>
+                    <input type="checkbox" id="hobby2" name="interests" value="hobby2">
+                    <label for="hobby2">Reading</label>
+                    <input type="checkbox" id="hobby3" name="interests" value="hobby3">
+                    <label for="hobby3">Swimmming</label>
+                    <br />
+                </fieldset>
+            </div>
+            <div>
+                <label>About you</label>
+                <br />
+                <textarea name="" id="" cols="50" rows="10"></textarea>
+                <br />
+            </div>
+            <div>
+                <input type="reset">
+                <button type="submit">submit</button>
+            </div>
+        </form>
+    </center>
+    </body>
+</html>

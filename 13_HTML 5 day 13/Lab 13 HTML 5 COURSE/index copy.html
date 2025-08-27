@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML 5 day 13</title>
+    <script src="modernizr-custom (12).js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div>
+      <div id="text">Color change</div>
+      <label for="Red">Red</label>
+      <input type="range" class="slider" value="0" min="0" max="255" step="1" id="sliderRed" >
+      <br />
+      <label for="Green">Green</label>
+      <input type="range" class="slider" value="0" min="0" max="255" step="1" id="sliderGreen" >
+      <br />
+      <label for="Blue">Blue</label>
+      <input type="range" class="slider" value="0" min="0" max="255" step="1" id="sliderBlue" >
+  </div>
+
+    <script>
+      const rgbSliders = document.querySelectorAll('.slider');
+      let text = document.getElementById("text");
+
+      function assignRGB() {
+          var red = sliderRed.value;
+          var green = sliderGreen.value;
+          var blue = sliderBlue.value;
+          color(red, green, blue);
+      }
+
+      rgbSliders.forEach(function(slider){
+        slider.addEventListener('input', assignRGB);
+      });
+
+      function color(r, g, b) {
+        const x = parseInt(r);
+        const y = parseInt(g);
+        const z = parseInt(b);
+        text.style.color = rgbToHex(x,y,z);
+        console.log(rgbToHex(x,y,z));
+      }
+
+      function rgbToHex(r, g, b) {
+          return "#" + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
+      }
+    </script>
+  </body>
+</html>

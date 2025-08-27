@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML 5 day 14</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body> 
+    <div class="container">
+      <div id="img">
+        <img src="./images/1.jpg">
+      </div>
+      <div id="song">
+        <audio ontimeupdate="changeTimeRange()"  loop>
+          <source src="./audios/1.mp3">
+        </audio>
+      </div>
+    </div>
+    <div class="controls">
+      <button onclick="playAud()">play</button>
+      <button onclick="pauseAud()">pause</button>
+      <button onclick="stopAud()">stop</button>
+      <button onclick="muteAud()">mute</button>
+    </div>
+    <div class="controls">
+      <br><br>
+      vol:<input id="vol" oninput="changeVol()" type="range" step="0.1" min="0" value="1" max="1">
+      <br><br>
+      playtime:<input id='time' oninput="changeTime()" type="range" min="0" value="0">
+      <br><br>
+    </div>
+    <div class="btn">
+      <button id="next">Next</button>
+      <button id="prev">Previous</button>
+    </div>
+    <div class="btn2">
+      <button id="song1">DIZZYTOOSKINNY - Risk</button>
+      <button id="song2">Cairokee - basrah_w_atoh</button>
+      <button id="song3">Sia - Unstoppable</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

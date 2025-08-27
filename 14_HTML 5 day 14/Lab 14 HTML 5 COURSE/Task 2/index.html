@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML 5 day 14</title>
+  </head>
+  <body> 
+     <input type="color">
+     <button onclick="doCanvas()">Click me</button>
+     <canvas id="canvas" width="400" height="400"></canvas>
+    <script>
+        var canvas = document.getElementById("canvas");
+        var ctx = canvas.getContext("2d");
+        var color = document.querySelector("input");
+        function doCanvas(){
+        
+          ctx.clearRect(0,0,400,400);
+          for(i=0; i<200; i++) {
+
+            var x = Math.floor(Math.random()*300);
+            var y = Math.floor(Math.random()*300);
+            var radius = Math.floor(Math.random()*20);
+
+            ctx.beginPath();
+            ctx.arc(x,y,radius,Math.PI*2,0,false);
+            ctx.strokeStyle = color.value;
+            ctx.stroke();
+            ctx.closePath();
+              
+          }
+        }
+    </script>
+  </body>
+</html>

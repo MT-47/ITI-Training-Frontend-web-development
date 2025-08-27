@@ -1,0 +1,35 @@
+.main-title {
+  color: red;
+}
+.main-subtitle {
+  color: green;
+}
+.main-btn {
+  color: red;
+}
+.main-btn:hover {
+  color: green;
+}
+
+.font-18px {
+  font-size: 18px;
+}
+
+.font-16px {
+  font-size: 16px;
+}
+
+.font-14px {
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  .finish-btn {
+    width: 100%;
+  }
+}
+@media (min-width: 501px) {
+  .finish-btn {
+    width: 50%;
+  }
+}/*# sourceMappingURL=style.css.map */

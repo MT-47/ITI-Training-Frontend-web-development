@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .changeColor{
+            color:red;
+            text-decoration: none;
+            
+        }
+        .myClass{
+            background-color: aqua;
+            padding: 5px;
+        }
+    </style>
+    <!-- <script src="https://code.jquery.com/jquery-3.7.1.js"></script> -->
+    <script src="code.jquery.com_jquery-3.7.1.js"></script>
+</head>
+
+<body>
+    <!-- <div class="myClass" id="myDiv">
+        <p>para 0</p>
+        <p>para 1</p>
+        <p>para 2</p>
+        <p>para 3</p>
+        <p>para 4</p>
+    </div>
+    <h1 class="myClass">my h1</h1>
+    <span>span</span>
+    <span>hello</span>
+    <a class="changeColor" id="mya" href="http:/www.google.com">click</a>
+    <a class="changeColor" href="http:/www.facebook.com">click</a>
+    <a class="changeColor" href="page2.html">click</a>
+    <input type="text">
+    <input type="password">
+    <textarea></textarea> -->
+    <!-- <button> toggle class</button>
+    <button> click</button> -->
+    <!-- <button>1</button>
+    <button>2</button>
+    <button>3</button> -->
+    <button>create btns</button>
+    <div id="divBtns">
+    <!-- <button>1</button>
+    <button>2</button>
+    <button>3</button> -->
+
+    </div>
+
+
+
+    <script>
+        //show() hide() toggle()
+        $("button").hide();
+
+        // var btn = document.querySelector("button");
+        // btn.addEventListener("click",function(){
+        //     var div = document.getElementById("divBtns");
+        //     for(var i=0;i<3;i++){
+        //         var bt = document.createElement("button");
+        //         bt.textContent = i+1;
+        //         bt.setAttribute("class","btns");
+        //         div.append(bt);
+
+        //     }
+        // //     var btns = document.getElementsByClassName("btns");
+        // // for(var i = 0;i<btns.length;i++){
+        // //     btns[i].addEventListener("click",function(){
+        // //         alert(this.textContent);
+        // //     })
+        // //}
+        // })
+      
+       
+        ///=> on()
+        //2- attach event to the elemetns created in run time 
+        // $("#divBtns").on("click",".btns",function(){
+        //     alert(this.textContent);
+        // })
+
+        //1= attach same handler to diffrent events
+        // $("h1").on("click mouseleave",function(){
+        //     $(this).toggleClass("myClass");
+        // })
+        //mouseenter mouseleave ==>hover
+        // $("h1").hover(function(){
+        //     $(this).toggleClass("myClass");
+        // })
+        // $("h1").hover(function(){
+        //     $(this).removeClass("myClass");
+        // },function(){
+        //     $(this).addClass("myClass");
+
+
+        // })
+        //events
+        // $("button").click(function(){
+        //     alert($(this).text());
+        //     $(this).off("click");
+        // })
+        // $("button").click(function(){
+        //     $("#myDiv").toggleClass("myClass");
+        // })
+
+        //create element 
+       // var h2 = $("<h2></h2>");
+        // var h2 = document.createElement("h2");
+        // $(h2).text("hello");
+        // console.log(h2);
+        //==add remove() element append()  prepend()
+        // $("#myDiv").prepend(h2);
+       // $("#myDiv").append("<h2>hello</h2>")
+        // $("p").remove();
+        //==modify css css()==> .style.color = ""
+        // $("p").css({
+        //     "background-color":"red",
+        //     "color":"white",
+        //     "padding":"5px"
+        // });
+       // $("p").css("background-color","red");
+        //==toggleClass() addClass("") removeClass("") ==>classList.add("") classList.remove("")
+        function test(){
+            $("a").toggleClass("myClass");
+        }
+        //$("a").addClass("myClass");
+       // $("a").removeClass("changeColor");
+        //===attr()==> setAttribute("href","") getAttribute("href")
+       // $("a").attr("class","myClass");
+        // $("#mya").attr("href","menna");//set
+        // $("a").attr({
+        //     "href":"menna",
+        //     "class":"myClass",
+        //     "target":"_blank"
+        // })
+       //alert( $("#mya").attr("href"));//get
+
+        //========================================
+        //==iteration each()
+        // $("p").each(function(){
+        //     // console.log(this.textContent);
+        //     console.log($(this).text());//js object
+        // })
+
+    //    var paras =  document.getElementsByTagName("p");
+    //    for(var i=0;i<paras.length;i++){
+    //     console.log(paras[i].textContent);
+    //    }
+       //========================
+        //selectors
+        // console.log($(":input"));
+        // console.log($("#myDiv"));
+        // console.log($(".myClass"));
+        // console.log($("span"));
+        // console.log($("span,.myClass"));
+        // console.log($("[href^='http']"));
+        // console.log($("[href$='html']"));
+        // console.log($("p:even"));
+        // console.log($("p:odd"));
+        // console.log($("span:contains('hello')"));
+
+    </script>
+</body>
+
+</html>

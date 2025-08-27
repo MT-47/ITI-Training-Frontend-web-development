@@ -1,0 +1,16 @@
+.body{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#originaldiv {
+    width: 20%;
+    height: 30vh;
+    background-color: rgb(169, 138, 198);
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  

@@ -1,0 +1,19 @@
+ul{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin: 30px;
+}
+.tab.active{
+    background-color: #afecaf;
+    color: white ;
+}
+.text{
+    display: none;
+    position: absolute;
+    width: 50%;
+}
+.text.active{
+    display: block;
+    background-color: #afecaf;
+}

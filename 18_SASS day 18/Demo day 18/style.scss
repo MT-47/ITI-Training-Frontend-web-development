@@ -1,0 +1,160 @@
+@import "./variables";
+//scss
+//sass
+// body{
+//     background-color: red;
+// }
+/* comment will map to css */
+//*nested
+.parent .child{
+    background-color: green;
+}
+.parent{
+    background-color: red;
+    .child{
+        background-color: gray;
+        .subchild{
+            background-color: blue;
+            .subsubchild{
+                background-color: tomato;
+            }
+        }
+    }
+}
+.subchild{
+    background-color: violet;
+}
+//?ambersand
+// .container{
+//     width: 80%;
+//     margin: 0 auto;
+//     &-fluid{
+//         width: 100%;
+//         margin: 0 auto;
+//         &:hover{
+//             background-color: rosybrown;
+//         }
+//     }
+//     &:hover{
+//         background-color: firebrick;
+//     }
+// }
+
+
+//?variables
+$font:20px; //&global
+.elem1{
+    $font:50px; //&local
+    font-size: $font;
+}
+$font:100px; //?override
+.elem2{
+    font-size: $font;
+    background-color: $primary;
+}
+
+//& directives
+//* @extend
+.box{
+    background-color: gray;
+    font-size: 20px;
+    width: 200px;
+    height: 200px;
+    // &-elem{
+    //     @extend .box;
+    //     border:2px solid green;
+    //     background-color: rebeccapurple;
+    // }
+}
+//?placeholder
+%square{
+    width:100px;
+    height: 100px;
+}
+.elem-square{
+    @extend %square;
+    border:2px solid green;
+}
+
+//^ @for
+@for $i from 1 through 10{
+    .for-elem-#{$i}{
+        font-size: $i *10px;
+    }
+}
+//^while
+$i:1;
+@while $i <=10{
+    .while-elem-#{$i}{
+        font-size:$i *10px;
+    }
+    $i:$i+1;
+}
+//^each
+$colors:red,blue,green,yellow;
+@each $col in $colors{
+    .each-elem-#{$col}{
+        background-color: $col;
+    }
+}
+$websites:(
+    "facebook":blue,
+    "youtube":red,
+    "github":black
+);
+@each $web,$col in $websites{
+    .#{$web}-website{
+        background-color: $col;
+    }
+}
+//? media query
+// @media (max-width:500px){
+//     body{
+//         background-color: brown;
+//     }
+//     div{
+//          background-color: red;
+//     }
+// }
+//* in scss
+// body{
+//     @media (max-width:500px){
+//         background-color: green;
+//     }
+// }
+// div{
+//     @media (max-width:500px){
+//         background-color: green;
+//     }
+// }
+//?@function /// @mixin
+@function half($size){
+    @return $size/2
+}
+$size:100px;
+.rect{
+    width: $size;
+    height: half($size);
+}
+.vv{
+    width: half($size);
+}
+@mixin block{
+    font-size: 20px;
+    color:green;
+    width: 300px;
+}
+.mix-elem{
+    @include block();
+    height: 400px;
+}
+@mixin theme($is-dark:true){
+    @if $is-dark{
+        background-color: rebeccapurple;
+    }@else{
+        background-color: gold;
+    }
+}
+body{
+    @include theme()
+}

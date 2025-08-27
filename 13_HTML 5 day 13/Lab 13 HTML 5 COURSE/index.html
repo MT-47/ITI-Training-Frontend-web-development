@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML 5 day 13</title>
+    <script src="modernizr-custom (12).js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form>
+      <input class="username" type="text" placeholder="Username" pattern="[A-Za-z]+" required/>
+      <p>the required username may only be a series of alphapetical letters</p>
+      <input class="email" type="email" placeholder="Email"  pattern="/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/" required>
+      <p>the required email may not include any special characters other than '@' sign</p>
+      
+      <input class="checkbox" type="checkbox">remember me</input>
+
+      <input type="submit" value="submit" onclick="savedata()" />
+    </form>
+    <script>
+      var inputname = document.querySelector(".username");
+      var inputemail = document.querySelector(".email");
+      var check = document.querySelector(".checkbox");
+      function savedata(){
+        if(check.checked){
+          localStorage.setItem("Username",inputname.value);
+          localStorage.setItem("Email",inputemail.value);
+        }else{
+          localStorage.removeItem("Username");
+          localStorage.removeItem("Email");
+        }
+      }
+    </script>
+  </body>
+</html>

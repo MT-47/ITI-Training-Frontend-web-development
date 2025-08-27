@@ -1,0 +1,19 @@
+.container{
+    width: 400px;
+    position: relative;
+    margin: 0 auto;
+    margin-top: 100px;
+  }
+  .container input[type="password"],
+  .container input[type="text"]{
+    width: 100%;
+    padding: 12px 36px 12px 12px;
+    box-sizing: border-box;
+  }
+  .fa-eye{
+    position: absolute;
+    top: 66%;
+    right: 4%;
+    cursor: pointer;
+    color: lightgray;
+  }

@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+}
+body{
+    font-family: "Work Sans", sans-serif;
+}
+
+header{
+    padding: 20px;
+}
+nav{
+    background-color: #ffffff;
+    display: flex;
+    padding: 0px 140px;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    height: 24px;
+    padding: 20px;
+}
+.nav ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+.nav li{
+    display: inline-block;
+}
+.nav li a {
+    text-decoration: none;
+  }
+
+  .Section_one {
+    background-image: url(../images/Section_one.jpeg);
+    background-size: cover;
+    height: calc(100vh - 64px);
+    position: relative;
+  }
+  .Section_one div {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    width: 320px;
+    max-width: 100%;
+  }
+  .Section_one h1 {
+    margin: 0;
+    font-weight: bold;
+    font-size: 50px;
+    color: #10cab7;
+  }
+  .Section_one p {
+    font-size: 19px;
+    line-height: 1.8;
+  }
+
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .features .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 20px;
+  }
+  .features .feat {
+    padding: 20px;
+    text-align: center;
+  }
+  .features .feat i {
+    color: #10cab7;
+  }
+  .features .feat h3 {
+    font-weight: 800;
+    margin: 30px 0;
+  }
+  .features .feat p {
+    line-height: 1.8;
+    color: #777;
+    font-size: 17px;
+  }

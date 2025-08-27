@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <audio ontimeupdate="changeTimeRange()"  autoplay loop>
+        <source src="Super Mario Bros (NES) Music - Overworld Theme.ogg">
+        <source src="Super Mario Bros (NES) Music - Overworld Theme.mp3">
+
+    </audio>
+    <button onclick="playAud()">play</button>
+    <button onclick="pauseAud()">pause</button>
+    <button onclick="stopAud()">stop</button>
+    <button onclick="muteAud()">mute</button>
+    <button onclick="test()">test</button>
+    <br><br> vol:<input id="vol" oninput="changeVol()" type="range" step="0.1" min="0" value="1" max="1"><br><br>
+    time:<input oninput="changeTime()" id='time' type="range" min="0" value="0"><br><br>
+
+    <script>
+        var aud = document.querySelector("audio");
+        var timeRange = document.getElementById("time");
+
+        // console.log(aud.duration);
+        window.addEventListener("load",function(){
+            timeRange.max = aud.duration;
+
+
+        })
+        function changeTimeRange(){
+             timeRange.value = aud.currentTime; 
+
+        }
+        function changeTime(){
+            aud.currentTime = timeRange.value;
+
+        }
+        function test(){
+            // console.log(aud.volume);
+          //  aud.volume = 0.5 
+          //console.log(aud.currentTime);  
+            // aud.currentTime = 100;
+          }
+        function playAud(){
+            aud.play();
+        }
+        function pauseAud(){
+            aud.pause();
+        }
+        function changeVol(){
+            var volRange = document.getElementById("vol");
+            aud.volume = volRange.value
+
+        }
+
+    function stopAud(){
+        aud.load();
+        aud.pause();
+
+    }
+    function muteAud(){
+        aud.muted = !aud.muted;
+
+    }
+
+    </script>
+    
+</body>
+</html>

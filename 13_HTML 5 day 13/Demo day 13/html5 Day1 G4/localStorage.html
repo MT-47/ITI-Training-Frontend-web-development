@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="savedata()">save data</button>
+    <button onclick="getdata()">get data</button>
+    <button onclick="cleardata()">clear item</button>
+    <button onclick="clearAlldata()">clear all</button>
+    <script>
+        function savedata(){
+            localStorage.setItem("score",2000);
+
+        }
+        function getdata(){
+            alert(localStorage.getItem("username"));
+        }
+        function cleardata(){
+            localStorage.removeItem("score");
+        }
+        function clearAlldata(){
+            localStorage.clear();
+        }
+        document.body.style.backgroundColor = "rgb(20,120,30)"
+    </script>
+    
+</body>
+</html>

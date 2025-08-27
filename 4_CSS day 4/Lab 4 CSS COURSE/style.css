@@ -1,0 +1,105 @@
+* {
+    margin: 0px;
+    padding: 0px;
+  }
+  /*header details*/
+  #navHeader {
+    background-color: #db545a;
+    display: flex;
+    padding: 0px 140px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  /*each container*/
+  .navContainer {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  /*each page item*/
+  .navContainer li {
+    display: inline-block;
+  }
+  /*each page link*/
+  .navContainer li a {
+    color: white;
+    text-decoration: none;
+  }
+  /*button details*/
+  .navContainer li button {
+    background-color: #000000;
+    padding: 15px 30px;
+    border: none;
+    color: white;
+    text-decoration: none;
+    margin-left: 100px;
+  }
+  /*active page*/
+  .active {
+    padding: 15px;
+    background-color: #b3b3b3;
+  }
+  #AP{
+    color: #000000;
+  }
+  .active:hover {
+    background-color: #000000;
+    #AP{
+        color: #ffffff;
+      }
+  }
+  /*button hover*/
+  .navContainer li button:hover {
+    background-color: #b3b3b3;
+    color: #000000;
+  }
+
+  
+  /*---------------------------------*/
+  
+  
+    #Contact {
+        background-image: url("./Images/1.png");
+        padding: 100px;
+        background-size: cover;
+        display: flex ;
+        justify-content: space-around;
+    }
+    .marginBottom {
+        margin-bottom: 50px;
+    }
+    .cardTitle {
+        color: #000000;
+        font-size: 35px;
+        margin-bottom: 25px;
+        display: flex ;
+        justify-content: center;
+    }
+    .descpTitle{
+        color: #000000;
+        font-size: 25px;
+        display: flex ;
+        justify-content: center;
+    }
+    .descp {
+        color: #000000;
+        font-size: 18px;
+        display: flex ;
+        justify-content: center;
+    }
+    .Phone{
+        color: #db545a;
+        font-size: 25px;
+        display: flex ;
+        justify-content: center;
+        text-decoration-line: underline;
+    }
+    .card {
+        width: 20%;
+        Min-height: 300px;
+        margin-top: 50px;
+        margin-bottom: 100px;
+        padding: 15px;
+        
+        background-color : #ffffff;
+    }

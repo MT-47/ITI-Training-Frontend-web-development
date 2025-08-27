@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.6.1.js"></script>
+    <style>
+        div {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+    <div></div>
+    <p>para</p>
+    <p>para</p>
+    <p class="para">para</p>
+    <p>para</p>
+    <p>para</p>
+    <p>para</p>
+    <button>fadeOut</button>
+    <button>fadeIn</button>
+    <button>fadeToggle</button>
+    <button>slideUp</button>
+    <button>slideDown</button>
+    <button>slideToggle</button>
+    <button>animate</button>
+    <button>stop animation</button>
+    <input type="text">
+    <button>click</button>
+
+    <script>
+        //==textContent==> text("") innerHtml==>html()   value==>val("")
+        $("div").html("<p>para</p>");
+        // $("input").val("menna");//set
+        $("button:contains('click')").click(function () {
+
+            if ($("input").val() === "") {
+                alert("try again")
+
+            }
+
+        })
+        // console.log($("input").val());//get
+        //==traversing methods
+        //$("p").not(".para").css("background-color","green");
+
+
+        //==channing===========
+        //$("div").text("hello").css("background-color","yellow").addClass("myClass");
+
+        //===================animation
+        $("button:contains('fadeOut')").click(function () {
+            $("div").fadeOut(2000);
+        })
+        $("button:contains('fadeIn')").click(function () {
+            $("div").fadeIn("slow");
+        })
+        $("button:contains('fadeToggle')").click(function () {
+            $("div").fadeToggle(3000);
+        })
+        $("button:contains('slideUp')").click(function () {
+            $("div").slideUp(2000);
+        })
+        $("button:contains('slideDown')").click(function () {
+            $("div").slideDown("slow");
+        })
+        $("button:contains('slideToggle')").click(function () {
+            $("div").slideToggle("fast");
+        })
+        $("button:contains('animate')").click(function () {
+            $("div").animate({
+                "left": "200px"
+            }, 3000);
+        })
+        $("button:contains('stop animation')").click(function () {
+            $("div").stop();
+        })
+
+
+    </script>
+
+</body>
+
+</html>

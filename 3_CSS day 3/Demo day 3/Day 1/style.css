@@ -1,0 +1,170 @@
+/* code css */
+/* selector{
+    color : red;
+}  */
+
+/* simple selectors */
+/* element name selector */
+h1 {
+  color: red !important;
+  text-align: right;
+}
+
+h1 {
+  color: aqua;
+}
+
+h2 {
+  color: blue;
+}
+/* id -> #*/
+#unique {
+  color: aqua;
+}
+
+#unique2 {
+  color: blueviolet;
+}
+
+/* class selector  ->h2 - hello1*/
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+/* #right {
+  text-align: right;
+} */
+
+.text {
+  font-size: 100px;
+  font-weight: 400;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: oblique;
+  /* captilize - lower/upper case */
+  text-transform: lowercase;
+}
+
+.blue {
+  width: 300px;
+  height: 300px;
+  background-color: blue;
+  text-align: center;
+}
+
+.white {
+  color: aliceblue;
+}
+
+/* 2 */
+div h2 {
+  text-align: right;
+}
+
+/* 100 */
+#center {
+  text-align: center;
+}
+
+/* does not have any effect on inline */
+.inline {
+  width: 100px;
+  height: 200px;
+  background-color: blue;
+}
+
+.block {
+  width: 100px;
+  height: 200px;
+  background-color: blueviolet;
+}
+
+.inline-block {
+  display: inline-block;
+  width: 500px;
+  height: 200px;
+  background-color: rgb(176, 158, 193);
+}
+.hamada {
+  display: block;
+}
+
+/* outer space */
+.margin {
+  margin: 20px;
+}
+/* inner space */
+.padding {
+  padding: 20px;
+}
+
+.border {
+  border: 5px solid red;
+}
+
+a {
+  background-color: brown;
+  color: white;
+  text-decoration: dashed;
+}
+
+.input {
+  width: 500px;
+  height: 200px;
+}
+
+.bg {
+  background-color: red;
+  width: 300px;
+  height: 300px;
+}
+
+.card {
+  /* margin: 20px;
+  margin-left: 50px; */
+
+  /* margin: 10px 20px 15px 20px; */
+  /* margin: 20px 10px; */
+  margin: 0px auto;
+}
+
+img {
+  text-align: center;
+}
+
+/* .bgImage {
+  width: 100%;
+  height: 500px;
+  background-image: url("./images/logo.png.webp");
+  background-repeat: no-repeat;
+  
+  background-color: blue;
+} */
+
+.bgImage {
+  width: 100%;
+  height: 500px;
+  background-color: aquamarine;
+  background-image: url("./images/pencils-on-the-table.jpg");
+  background-repeat: no-repeat;
+  background-size: auto;
+  background-position: bottom left;
+
+  /* cover -> img -> width container -> crop overflow img */
+  /* contain -> img -> save propotion of the img */
+  /* auto -> img as it is */
+}
+/* #card {
+  width: 100px;
+  margin: 0 auto;
+} */
+
+/* Notes :
+!important 
+inline
+selector specificity ->calculation
+order
+*/

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        window.navigator.geolocation.getCurrentPosition(success,error);
+        function success(pos){
+            console.log(pos.coords.latitude);
+            console.log(pos.coords.longitude);
+        }
+        function error(){
+            alert("try again")
+        }
+        // success(56);
+
+        // function test(x){
+        //     console.log(x);
+
+        // }
+        // test("menna");
+
+    </script>
+</body>
+</html>

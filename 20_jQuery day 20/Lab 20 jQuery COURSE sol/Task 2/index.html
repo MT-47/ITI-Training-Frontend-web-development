@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jQuery day 20</title>
+    <script src="code.jquery.com_jquery-3.7.1.js"></script>
+    <style>
+      .menu {
+        width: 200px;
+        height: 100vh;
+        background-color: bisque;
+        left: -70px;
+        position: relative;
+        margin: -8px;
+      }
+      .content {
+        margin: 8px 8px 8px 8px;
+        font-size: 25px;
+      }
+      .Tab1,
+      .Tab2 {
+        cursor: pointer;
+      }
+      .Tab1content,
+      .Tab2content {
+        display: none;
+        margin-left: 4px;
+        color: brown;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu">
+      <div class="content">
+        <div class="Tab1">Tab 1</div>
+        <div class="Tab1content">hello</div>
+        <div class="Tab2">Tab 2</div>
+        <div class="Tab2content">bye</div>
+      </div>
+    </div>
+    <script>
+      $(".menu").hover(
+        function () {
+          $(this).css("left", "0");
+        },
+        function () {
+          $(this).css("left", "-70px");
+        }
+      );
+      $(".Tab1").click(function () {
+        $(".Tab1content").slideToggle("slow");
+      });
+      $(".Tab2").click(function () {
+        $(".Tab2content").slideToggle("slow");
+      });
+    </script>
+  </body>
+</html>

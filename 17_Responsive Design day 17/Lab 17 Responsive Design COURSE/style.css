@@ -1,0 +1,9 @@
+.color {
+  background-color: #b4dd10;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+}
+.card-img {
+  height: 300px;
+}

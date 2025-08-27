@@ -1,0 +1,268 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;800;900&family=Londrina+Outline&family=Roboto:wght@400;500&display=swap");
+
+/* variables */
+/* global scope */
+:root {
+  --primary: #d82a4e;
+}
+/* local scope */
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+/* nav bar */
+body {
+  font-family: "Roboto", sans-serif;
+}
+#navHeader {
+  background-color: black;
+  display: flex;
+  padding: 10px 120px;
+  /* margin: 50px; */
+  /* justify-content: center;
+  align-items: center; */
+  justify-content: space-between;
+  align-items: center;
+}
+.navContainer {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.navContainer li {
+  display: inline-block;
+}
+
+.active {
+  padding: 20px;
+  background-color: #878787;
+}
+.navContainer li a {
+  font-size: 14px;
+  color: white;
+  text-decoration: none;
+}
+
+/* .navContainer li a:hover {
+  color: #d82a4e;
+} */
+
+/* .navContainer li:hover {
+  background-color: #e34343;
+} */
+
+/* .navContainer li a:hover {
+  background-color: #e34343;
+  color: black;
+} */
+
+/* .active:hover {
+  background-color: #e34343;
+  color: black;
+}
+
+ul li a:hover {
+  color: green;
+} */
+
+.active:hover {
+  background-color: #e34343;
+}
+
+.active:hover a {
+  color: black;
+}
+
+.navContainer li button {
+  background-color: var(--primary);
+  padding: 16px 32px;
+  border: none;
+  color: white;
+  text-decoration: none;
+  margin-left: 100px;
+}
+
+.navContainer li button:hover {
+  background-color: #7a192d;
+  color: #474747;
+}
+/* Landing page */
+#landing {
+  background-color: #878787;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("./images/pencils-on-the-table.jpg");
+  background-size: cover;
+}
+
+.flexContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.landingDesc {
+  color: white;
+  padding: 0 250px;
+  text-align: center;
+  width: 60%;
+}
+
+.landingDesc h1 {
+  font-size: 55px;
+  font-weight: 300;
+  margin-bottom: 24px;
+}
+
+.landingDesc p {
+  font-size: 14px;
+  font-weight: 200;
+  line-height: 2.2;
+}
+/* search */
+#search {
+  width: 70%;
+  margin: 0 auto;
+  background-color: var(--primary);
+  padding: 60px;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#search h2 {
+  color: white;
+  margin-bottom: 24px;
+  font-size: 48px;
+  font-weight: 200;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  /* justify-content: center; */
+  align-items: center;
+  padding: 40px;
+  background-color: white;
+}
+
+input {
+  /* by default : box sizing */
+  /* box-sizing: border-box; */
+  padding: 18px 30px;
+  background-color: #edf4f6;
+  border: none;
+  outline: 0;
+}
+input:focus {
+  border-bottom: 2px solid var(--primary);
+}
+/* input:focus {
+  border-bottom: 2px solid #d82a4e;
+} */
+
+.btn {
+  /* by default : box sizing */
+  /* box-sizing: border-box; */
+  background-color: #d82a4e;
+  height: 52px;
+  padding: 12px 24px;
+  border: none;
+  color: white;
+}
+/* course categories */
+#courseCategories {
+  /* background-color: bisque; */
+  padding: 115px;
+}
+
+.header {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  width: 70%;
+  margin: 0 auto;
+}
+
+.title {
+  color: #474747;
+  font-size: 48px;
+  margin-bottom: 25px;
+}
+
+.descp {
+  color: #878787;
+  font-size: 14px;
+  line-height: 2.2;
+}
+.container {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  /* flex-wrap: wrap; */
+}
+
+.cardDetails {
+  background-color: #edf4f6;
+  padding: 20px;
+}
+
+.cardDetails:hover {
+  background-color: #d82a4e;
+}
+
+.cardDetails:hover .cardTitle {
+  color: aliceblue;
+}
+
+.cardDetails:hover .descp {
+  color: aliceblue;
+}
+
+.cardDetails:hover .courseNum {
+  color: aliceblue;
+}
+
+.marginBottom {
+  margin-bottom: 12px;
+}
+.card {
+  margin: 8px;
+  width: 450px;
+}
+.cardTitle {
+  font-size: 20px;
+}
+.courseNum {
+  font-size: 18px;
+  font-weight: 600;
+  color: #d82a4e;
+}
+.cardImage {
+  width: 100%;
+  height: 200px;
+  background-image: url("./images/pencils-on-the-table.jpg");
+  background-size: auto;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #878787;
+}
+
+.padding {
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.padd {
+  box-sizing: border-box;
+  padding: 30px;
+}

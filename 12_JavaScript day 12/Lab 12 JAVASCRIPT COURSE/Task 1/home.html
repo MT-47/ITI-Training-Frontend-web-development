@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>home</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container" id="namedisplay"></div>
+      <div class="container" id="eamildisplay"></div>
+    </nav>
+    <script>
+      let box1 = document.getElementById("namedisplay");
+      let box2 = document.getElementById("eamildisplay");
+
+      const username = localStorage.getItem("Username");
+      const email = localStorage.getItem("Email");
+
+      box1.innerHTML = "Hello " + username;
+      box2.innerHTML = email;
+    </script>
+  </body>
+</html>

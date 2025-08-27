@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="modernizr-custom (12).js"></script>
+</head>
+<body>
+    <form>
+
+        <input min="10" max="60" type="number" required>
+        <input oninput="changeNum()" value="10" min="10" max="60" step="2" type="range">
+        <span>10</span>
+       <br><br> email<input placeholder="example@example.com" type="email" pattern="[a-z0-9]+@[a-z]+\.[a-z]{2,3}">
+       <br><br> color <input type="color">
+       <br><br> url <input type="url">
+       <br><br> tel <input type="tel">
+       <br><br> search <input type="search">
+        <input type="submit">
+    </form>
+    <button onclick="test()">test</button>
+    <!-- <header>
+        hello
+    </header>
+    <footer>
+
+    </footer> -->
+    <!-- <input type="date" > -->
+    <script>
+        var inp = document.querySelector("input");
+        function changeNum(){
+            var range = document.querySelector("input[type='range']");
+            var span = document.querySelector("span");
+            span.textContent = range.value;
+
+            
+
+        }
+function test(){
+    var color = document.querySelector("input[type='color']");
+    document.body.style.backgroundColor = color.value;
+    // alert(Number(inp.value)+10);//"20"+10 "2010"
+    // alert(inp.valueAsNumber+10);
+    //inp.stepUp(2);
+    // inp.stepDown(3);
+    // var range = document.querySelector("input[type='range']");
+    // range.stepUp(2);
+}
+    // //    alert(Modernizr.inputtypes.date);
+    // if(!Modernizr.inputtypes.date){
+    //     alert("plz change your browser");
+    // }
+    </script>
+</body>
+</html>

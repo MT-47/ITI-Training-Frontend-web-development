@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jQuery day 20</title>
+    <script src="code.jquery.com_jquery-3.7.1.js"></script>
+    <style>
+      section,
+      div {
+        width: 500px;
+        text-align: center;
+        border: 1px solid;
+      }
+      section div:nth-child(even) {
+        background-color: gainsboro;
+      }
+      section div:nth-child(odd) {
+        background-color: #d68f02;
+      }
+    </style>
+  </head>
+  <body>
+    <button>get posts</button>
+    <section class="head" style="display: none">
+      <div class="title">title</div>
+      <div class="body">body</div>
+    </section>
+    <section class="content" style="display: none"></section>
+    <script>
+      $("button").click(function () {
+        $.ajax({
+          url: "https://jsonplaceholder.typicode.com/posts",
+          method: "get",
+          success: function (postsArr) {
+            for (var i = 0; i < postsArr.length; i++) {
+              var div = document.createElement("div");
+              $(div).html(
+                `<div>${postsArr[i].title}</div> <div>${postsArr[i].body}</div>`
+              );
+              $(".content").append(div);
+            }
+            $("section").show();
+          },
+        });
+      });
+    </script>
+  </body>
+</html>

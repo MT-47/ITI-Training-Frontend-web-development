@@ -1,0 +1,43 @@
+.box {
+  background-color: aqua;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+p {
+  width: 60%;
+  text-align: center;
+}
+
+.content {
+  text-align: center;
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+  align-items: center;
+}
+
+#btn {
+  width: 20%;
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  background-color: rgb(181, 144, 215);
+}
+
+#btn:hover {
+  background-color: rgb(112, 67, 154);
+}
+
+/* toggle */
+.contentHidden {
+  display: none;
+}
+

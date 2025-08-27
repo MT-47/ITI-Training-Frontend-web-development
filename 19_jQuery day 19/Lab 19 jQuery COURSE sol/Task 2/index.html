@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jQuery day 19</title>
+    <script src="code.jquery.com_jquery-3.7.1.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <ul>
+      <li class="tab">Tab One</li>
+      <li class="tab">Tab Two</li>
+      <li class="tab">Tab Three</li>
+      <li class="tab">Tab Four</li>
+    </ul>
+    <div class="text">Tab 1</div>
+    <div class="text">Tab 2</div>
+    <div class="text">Tab 3</div>
+    <div class="text">Tab 4</div>
+    <script>
+      $(".tab").eq(0).addClass("active");
+      $(".text").eq(0).addClass("active");
+      
+        $(".tab").click(function(){
+
+          var Active = $(this).index();
+
+          $(".tab").removeClass("active");
+          $(this).addClass("active");
+          
+          $(".text").removeClass("active");
+          $(".text").eq(Active).addClass("active");
+          
+        });
+    </script>
+  </body>
+</html>
+

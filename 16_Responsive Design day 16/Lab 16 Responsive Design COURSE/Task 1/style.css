@@ -1,0 +1,62 @@
+section {
+    height: 700px;
+    background-color: #ffffff;
+    color: #ffffff;
+    font-size: 26px;
+    gap : 8px;
+    display: grid;
+    grid-template-areas:
+        'head head head'
+        'sidenav main sidebar' 
+        'foot foot foot';
+}
+header {
+    background-color: #5070B5;
+    grid-area: head;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sidenav {
+    background-color: #B95F21;
+    grid-area: sidenav;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+article {
+    background-color: #81A43C;
+    grid-area: main;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sidebar {
+    background-color: #B95F21;
+    grid-area: sidebar;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer {
+    background-color: #5070B5;
+    grid-area: foot;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (max-width: 500px) {
+    body {
+      background-color: yellow;
+    }
+    section {
+        background-color: yellow;
+        grid-template-areas:
+            "head head head "
+            "sidenav sidenav sidenav "
+            "main main main "
+            "sidebar sidebar sidebar "
+            "foot foot foot ";
+    }
+  }
+/* ___________________________ */

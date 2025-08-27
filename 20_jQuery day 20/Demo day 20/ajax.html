@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            width: 250px;
+            text-align: center;
+        }
+        table,th,td{
+            border:1px solid
+        }
+       tbody tr:nth-child(even){
+            background-color: gainsboro;
+        }
+      tbody tr:nth-child(odd){
+            background-color: rgb(4, 255, 255);
+        }
+    </style>
+    <script src="jquery-3.6.1.js"></script>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa inventore cupiditate, nulla dolor, neque consequatur incidunt voluptate odio modi, ut qui enim! Ipsum pariatur, beatae deserunt aliquam ut expedita libero?</p>
+    <button>get users</button>
+    <table style="display: none;">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- <tr>
+                <td>1</td>
+                <td>menna</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>hamada</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>ahmed</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>ahmed</td>
+            </tr>
+        -->
+        </tbody>
+    </table>
+    <script>
+        $("button").click(function(){
+            $.ajax({
+                "url":"https://jsonplaceholder.typicode.com/users",
+                "method":"get",
+                "success":function(usersArr){
+                    //console.log(usersArr[0].name);//js object[{},{}]
+                    for(var i=0;i<usersArr.length;i++){
+                        var tr = document.createElement("tr");
+                        $(tr).html( `<td>${usersArr[i].id}</td> <td>${usersArr[i].name}</td>`);
+                        $("tbody").append(tr);
+
+                    }
+                    $("table").show();
+
+
+                    //var tr = $("<tr></tr>");
+                }
+            })
+        })
+
+        // function test(x){
+
+        // }
+        // test(20)
+        //dom
+        // <employee>
+        //     <name>menna</name>
+        //     <age>25</age>
+        //     <salary>2000</salary>
+        // </employee>
+        // <employee>
+        //     <name>ahmed</name>
+        //     <age>30</age>
+        //     <salary>3000</salary>
+        // </employee>
+        // <employee>
+        //     <name>hamada</name>
+        //     <age>60</age>
+        //     <salary>3000</salary>
+        // </employee>
+        // `
+        // [
+        //     {
+        //         "name":"menna",
+        //         "age":"25",
+        //         "salary":"2000"
+        //     },
+        //     {
+        //         "name":"ahmed",
+        //         "age":"30",
+        //         "salary":"3000"
+        //     },
+        //     {
+        //         "name":"hamada",
+        //         "age":"60",
+        //         "salary":"3000"
+        //     }
+
+        // ]
+
+        // `
+     
+        // var js = JSON.parse(json)//convert json Object to js Object
+        //var json = JSON.stringify(js)//convert js object to Json object
+
+    </script>
+</body>
+</html>
